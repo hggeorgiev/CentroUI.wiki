@@ -1,6 +1,4 @@
-# CnList
-
-List element.
+List element (collection of related items).
 
 ## Selectors
 
