@@ -6,6 +6,8 @@ Block which can be comprised of header, content, and footer (text/images/etc).
 * CnCardContent
 * CnCardFooter
 
+## Details
+
 ### CnCardHeader
 
 Header of the card.
