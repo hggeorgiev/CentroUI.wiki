@@ -4,6 +4,10 @@ CnNavbar - section of a VR graphical user interface intended to aid visitors in 
 
 ## Selectors
 
+* CnNavItem
+
+## Details
+
 ### CnNavItem
 
 Navigation bar item.
