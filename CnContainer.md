@@ -1,4 +1,4 @@
-Main (parent) container of the elements that will be rendered (in VR). 
+Main (parent) container of the elements that will be rendered (VR interface). 
 In addition, specifies the position and direction of the container window.
 
 ## Selectors
