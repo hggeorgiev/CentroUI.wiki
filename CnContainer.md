@@ -1,4 +1,5 @@
-Contains the elements that will be displayed in VR as well as specifies the position and direction of the container window.
+Main (parent) container of the elements that will be rendered (in VR). 
+In addition, specifies the position and direction of the container window.
 
 ## Selectors
 
