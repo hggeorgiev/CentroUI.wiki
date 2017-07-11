@@ -1,12 +1,11 @@
-Main (parent) container of the elements that will be rendered (VR interface). 
-In addition, specifies the position and direction of the container window.
+CnContainer is a rectangular plane that can contain various elements at a comfortable distance
+from the user. Usually aligns items inside it using multiple `CnRows`
 
 ## Selectors
 
-* CnRow
+* CnContainer
 
-## Details
+## Attributes
+ **direction** - `left` `right` `back` (default `front`) - Defines the direction of the contaienr
 
-### CnRow
-
-Contains a single **row** of data (i.e. in **row** direction). Must be specified within ***CnContainer***
+ **color** - `hex,rgb (default `rgba(255,255,255,0.3`) - Defines the background color of the contaienr
