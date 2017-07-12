@@ -12,7 +12,7 @@ The raycaster first checks for the existence of a controller, if there is none c
 
 ### Using CnRayCaster
 
-In the `<project root>/vr/client.js` folder, import the `CnRayCaster` and `THREE.js` (needed for rendering the touch controllers):
+In the `<project root>/vr/client.js` folder, import the `CnRayCaster` and `THREE.js` :
 
 ```
 // vr/client.js
