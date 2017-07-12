@@ -41,13 +41,15 @@ Lastly, add the following options to  the `new VRInstance()` instantiation:
  //...
 
 function init(bundle, parent, options) {
+    // Initialize a new Scene
     const scene = new THREE.Scene();
     const vr = new VRInstance(bundle, 'YourProjectName', parent, {
-
+         // Add a raycaster array and initialize the CnRayCaster
         raycasters: [
             new CnRayCaster(scene)
         ],
-        cursorVisibility: "visible", // Add cursorVisibility
+        // Enable cursor visibility
+        cursorVisibility: "visible",
 
         scene: scene,
         ...options,
