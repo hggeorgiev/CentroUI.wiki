@@ -2,8 +2,8 @@ Raycasters allow the user to target elements in 3D space. However, a raycaster s
 
 ### Support
 CentroUI's raycaster covers support for:
-* **Controller** - Vive, Oculus, Daydream, GearVR
-* **Mouse**
+* **Controllers** - Vive, Oculus, Daydream, GearVR
+* **Mouse input**
 * **Gaze**
 
 The raycaster first checks for the existence of a controller, if there is none connected, it checks for a functioning mouse. If none is found, it falls back to gaze control.
