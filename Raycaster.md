@@ -58,4 +58,4 @@ function init(bundle, parent, options) {
 
 *Congratulations!* You now have a raycaster that works on all devices and with all controllers!
 
-![s](https://gifyu.com/images/200w_d1e743b.gif)
+![Oculus touch demo](https://gifyu.com/images/giphy15ad04.gif)
