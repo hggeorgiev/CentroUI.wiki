@@ -1,4 +1,6 @@
-Raycasters allow the user to target elements in 3D space. However, a raycaster should support working with different controllers (or the lack of such)  depending on the device that has the WebVR application opened in. In order to ensure an optimal experience on every device, regardless of the user's setup, a raycaster has to have a fallback mechanism in order to ensure that the user can interact with the application and its UI.
+Raycasters allow the user to target elements in 3D space. However, a raycaster should support working with different controllers (or the lack of such) depending on the environment in which the WebVR application is opened in. 
+
+In order to ensure an optimal experience on every device, regardless of the user's setup, CentroUI has a raycaster with a fallback mechanism in order to ensure that the user can interact with the application and its UI.
 
 ### Support
 CentroUI's raycaster covers support for:
