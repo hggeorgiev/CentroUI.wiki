@@ -58,4 +58,4 @@ function init(bundle, parent, options) {
 
 *Congratulations!* You now have a raycaster that works on all devices and with all controllers!
 
-<div style="width:100%;height:0;padding-bottom:56%;position:relative;"><iframe src="https://giphy.com/embed/xUA7aNqjTtPKEEk0pi" width="100%" height="100%" style="position:absolute" frameBorder="0" class="giphy-embed" allowFullScreen></iframe></div><p><a href="https://giphy.com/gifs/xUA7aNqjTtPKEEk0pi">via GIPHY</a></p>
+![s](https://gifyu.com/images/200w_d1e743b.gif)
