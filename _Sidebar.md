@@ -7,6 +7,7 @@
 *  [Card](https://github.com/Centroida/CentroUI/wiki/CnCard)
 *  [List](https://github.com/Centroida/CentroUI/wiki/CnList)
 *  [Input text](https://github.com/Centroida/CentroUI/wiki/TextInput)
+*  [Button](https://github.com/Centroida/CentroUI/wiki/CnButton)
 
 #### Layout
 *  [Container](https://github.com/Centroida/CentroUI/wiki/CnContainer)
